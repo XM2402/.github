@@ -1,5 +1,7 @@
-# XM2402
 <p align="left"><img src="logo.png" alt="XM2402" width="300" height="300"/></p>
+# XM2402
+
+---
 
 XM2402 是班级的编号，
 也是我们从 2024 年一路用到毕业的线上据点，
